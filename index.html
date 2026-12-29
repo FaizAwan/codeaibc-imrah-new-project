@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>POS Demo – Retail Shop System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/app.js"></script>
+</head>
+<body>
+    <header class="header">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-controls="sidebar" aria-expanded="false">
+            ☰
+        </button>
+        <h1 class="logo">POS Demo</h1>
+        <nav class="header-nav">
+            <a href="#/dashboard" class="nav-link">Dashboard</a>
+            <a href="#/about" class="nav-link">About</a>
+            <a href="#/contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <nav class="sidebar-nav">
+            <section class="nav-group">
+                <h2 class="group-title">Management</h2>
+                <a href="#/products" class="nav-item">Products</a>
+                <a href="#/categories" class="nav-item">Categories</a>
+                <a href="#/brands" class="nav-item">Brands</a>
+                <a href="#/units" class="nav-item">Units</a>
+                <a href="#/customers" class="nav-item">Customers</a>
+                <a href="#/suppliers" class="nav-item">Suppliers</a>
+                <a href="#/purchases" class="nav-item">Purchases</a>
+                <a href="#/stock-adjustments" class="nav-item">Stock Adjustments</a>
+                <a href="#/sales" class="nav-item">Sales</a>
+                <a href="#/held-bills" class="nav-item">Held Bills</a>
+                <a href="#/sales-returns" class="nav-item">Sales Returns</a>
+                <a href="#/discounts" class="nav-item">Discounts & Offers</a>
+                <a href="#/loyalty" class="nav-item">Loyalty Points</a>
+                <a href="#/credit-ledger" class="nav-item">Credit Ledger</a>
+                <a href="#/cash-register" class="nav-item">Cash Register</a>
+                <a href="#/expenses" class="nav-item">Expenses</a>
+                <a href="#/tax-rates" class="nav-item">Tax Rates</a>
+                <a href="#/commission" class="nav-item">Commission</a>
+                <a href="#/users" class="nav-item">Users & Roles</a>
+                <a href="#/branches" class="nav-item">Branches</a>
+                <a href="#/settings" class="nav-item">Settings</a>
+                <a href="#/notifications" class="nav-item">Notifications</a>
+                <a href="#/audit-log" class="nav-item">Audit Log</a>
+                <a href="#/contact-messages" class="nav-item">Contact Messages</a>
+                <a href="#/tenants" class="nav-item">Tenants</a>
+                <a href="#/plans" class="nav-item">Plans</a>
+                <a href="#/subscriptions" class="nav-item">Subscriptions</a>
+                <a href="#/subscription-payments" class="nav-item">Subscription Payments</a>
+            </section>
+            <section class="nav-group">
+                <h2 class="group-title">SaaS Demo</h2>
+                <a href="#/pricing" class="nav-item">Pricing</a>
+                <a href="#/signup" class="nav-item">Sign Up</a>
+                <a href="#/login" class="nav-item">Login</a>
+                <a href="#/tenant-dashboard" class="nav-item">Tenant Dashboard</a>
+                <a href="#/super-admin" class="nav-item">Super Admin</a>
+            </section>
+        </nav>
+    </aside>
+
+    <main class="main-content" id="main">
+        <!-- Content will be injected by app.js -->
+    </main>
+
+    <template id="toast-template">
+        <div class="toast" role="alert" aria-live="assertive"></div>
+    </template>
+</body>
+</html>
